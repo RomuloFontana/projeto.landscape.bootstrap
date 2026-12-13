@@ -49,7 +49,6 @@
     border-color: rgb(44, 44, 44);
 }
 
-#galeria .card,
 #feedback .card{
     border:none;
     background-color: #fff;
@@ -119,4 +118,80 @@ a{
 
 #contato span{
     color: black;
+}
+
+.service-video {
+    display: block;
+    width: 100%;
+    max-height: 65vh;
+    border-radius: .4rem;
+    margin-bottom: .75rem;
+    background: #171717;
+}
+
+section {
+    scroll-margin-top: 5rem;
+}
+#galeria .row {
+    row-gap: 2.5rem;
+    margin-top: 1.75rem;
+}
+#galeria article {
+    text-align: center;
+}
+#galeria h1,
+#galeria h2,
+#galeria p {
+    color: #000;
+}
+#galeria h2 {
+    font-size: 2rem;
+    text-wrap: balance;
+}
+#galeria p {
+    font-family: "Dancing Script", cursive;
+    line-height: 1.2;
+    text-wrap: pretty;
+}
+#galeria img {
+    display: block;
+    width: 100%;
+    border-radius: .4rem;
+}
+#galeria .price {
+    margin: .75rem 0 0;
+
+}
+@media (max-width: 767px) {
+    #galeria .price {
+        font-size: clamp(1.75rem, 8.5vw, 2.25rem);
+        font-weight: 700;
+    }
+    .navbar-brand {
+        margin: 0;
+        font-size: clamp(1.25rem, 6.5vw, 1.85rem) !important;
+    }
+    .navbar-toggler {
+        min-height: 44px;
+    }
+    .nav-link {
+        padding-block: .75rem;
+    }
+    #galeria .container {
+        padding-inline: 1.25rem;
+    }
+    #galeria article + article {
+        padding-top: 2rem;
+        border-top: 1px solid #f1d5d2;
+    }
+    #galeria h1 {
+        padding-top: 1.5rem !important;
+        font-size: 2.5rem;
+    }
+    #galeria h2 {
+        font-size: 2.15rem;
+    }
+    #galeria .service-video {
+        max-height: none;
+    }
 }
